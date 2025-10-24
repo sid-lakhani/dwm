@@ -1,0 +1,1 @@
+/home/sidlakhani/dwm-dots/dwm/config.h
